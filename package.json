@@ -1,0 +1,1 @@
+{"name":"still-yoga-asset-tools","version":"0.4.0","private":true,"type":"module","description":"Optional original SVG asset generation for the native Godot app. No JavaScript runtime in the app.","scripts":{"assets":"node scripts/build_assets.mjs"}}

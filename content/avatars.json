@@ -1,0 +1,255 @@
+{
+  "sage": {
+    "name": "Sage",
+    "description": "Grounded and unhurried.",
+    "style": "human",
+    "category": "people",
+    "expression": "calm",
+    "skin": "#d99a71",
+    "hair": "#302e33",
+    "shirt": "#b85d42",
+    "pants": "#285152",
+    "accent": "#d99a71",
+    "mat": "#97b4a4",
+    "hair_style": "bun",
+    "personality": {
+      "breath_period": 4.6,
+      "breath_amount": 0.005,
+      "blink_interval": 3.8,
+      "wave_speed": 2.6,
+      "greeting_seconds": 2.4
+    }
+  },
+  "pip": {
+    "name": "Pip",
+    "description": "Curious, light, and a little playful.",
+    "style": "stick",
+    "category": "simple",
+    "expression": "curious",
+    "skin": "#f2dcc6",
+    "hair": "#824b38",
+    "shirt": "#a86447",
+    "pants": "#a86447",
+    "accent": "#a86447",
+    "mat": "#c1b49e",
+    "personality": {
+      "breath_period": 5.95,
+      "breath_amount": 0.005,
+      "blink_interval": 5.3,
+      "wave_speed": 3.8,
+      "greeting_seconds": 2.4
+    }
+  },
+  "moss": {
+    "name": "Moss",
+    "description": "A mellow little robot.",
+    "style": "robot",
+    "category": "robots",
+    "expression": "curious",
+    "skin": "#b2d1c3",
+    "hair": "#365b50",
+    "shirt": "#759e8f",
+    "pants": "#486e62",
+    "accent": "#4e7c6b",
+    "mat": "#adb7a7",
+    "personality": {
+      "breath_period": 4.6,
+      "breath_amount": 0.009000000000000001,
+      "blink_interval": 4.3,
+      "wave_speed": 3.0,
+      "greeting_seconds": 2.4
+    }
+  },
+  "finch": {
+    "name": "Finch",
+    "description": "A friendly fox who takes things slowly.",
+    "style": "fox",
+    "category": "creatures",
+    "expression": "curious",
+    "skin": "#d6a075",
+    "hair": "#694637",
+    "shirt": "#bd8260",
+    "pants": "#785a45",
+    "accent": "#bd8260",
+    "mat": "#bdb09b",
+    "personality": {
+      "breath_period": 5.5,
+      "breath_amount": 0.007,
+      "blink_interval": 5.3,
+      "wave_speed": 3.8,
+      "greeting_seconds": 2.4
+    }
+  },
+  "clover": {
+    "name": "Clover",
+    "description": "A soft rabbit with a gentle rhythm.",
+    "style": "rabbit",
+    "category": "creatures",
+    "expression": "curious",
+    "skin": "#e8dacc",
+    "hair": "#766459",
+    "shirt": "#bca69a",
+    "pants": "#8f7d73",
+    "accent": "#c3afa0",
+    "mat": "#bfb7a8",
+    "personality": {
+      "breath_period": 5.95,
+      "breath_amount": 0.009000000000000001,
+      "blink_interval": 3.8,
+      "wave_speed": 2.6,
+      "greeting_seconds": 2.4
+    }
+  },
+  "olive": {
+    "name": "Olive",
+    "description": "A steady bear with a reassuring presence.",
+    "style": "bear",
+    "category": "creatures",
+    "expression": "curious",
+    "skin": "#b39a76",
+    "hair": "#574c3c",
+    "shirt": "#8d9c7b",
+    "pants": "#65745b",
+    "accent": "#a18b6b",
+    "mat": "#b6b6a1",
+    "body_width": 40,
+    "leg_width": 23,
+    "arm_width": 15,
+    "personality": {
+      "breath_period": 6.4,
+      "breath_amount": 0.005,
+      "blink_interval": 4.3,
+      "wave_speed": 3.0,
+      "greeting_seconds": 2.4
+    }
+  },
+  "luna": {
+    "name": "Luna",
+    "description": "A composed cat, happy to pause awhile.",
+    "style": "cat",
+    "category": "creatures",
+    "expression": "curious",
+    "skin": "#bcbfc3",
+    "hair": "#515967",
+    "shirt": "#9ca9b5",
+    "pants": "#687888",
+    "accent": "#9aa5b0",
+    "mat": "#b6b9b8",
+    "personality": {
+      "breath_period": 4.6,
+      "breath_amount": 0.007,
+      "blink_interval": 4.8,
+      "wave_speed": 3.4,
+      "greeting_seconds": 2.4
+    }
+  },
+  "fern": {
+    "name": "Fern",
+    "description": "A leafy companion with a very slow exhale.",
+    "style": "plant",
+    "category": "garden",
+    "expression": "calm",
+    "skin": "#b8c59a",
+    "hair": "#486144",
+    "shirt": "#81976e",
+    "pants": "#5b7351",
+    "accent": "#8fa67c",
+    "mat": "#b9b5a0",
+    "personality": {
+      "breath_period": 7.2,
+      "breath_amount": 0.006,
+      "blink_interval": 5.3,
+      "wave_speed": 3.8,
+      "greeting_seconds": 2.4
+    }
+  },
+  "nova": {
+    "name": "Nova",
+    "description": "A patient stargazer with a bright visor.",
+    "style": "robot",
+    "category": "robots",
+    "expression": "curious",
+    "skin": "#d6c7ea",
+    "hair": "#59496e",
+    "shirt": "#a396bd",
+    "pants": "#675779",
+    "accent": "#8879a1",
+    "mat": "#b8b2c2",
+    "head_shape": "visor",
+    "body_width": 30,
+    "personality": {
+      "breath_period": 5.05,
+      "breath_amount": 0.005,
+      "blink_interval": 4.8,
+      "wave_speed": 3.4,
+      "greeting_seconds": 2.4
+    }
+  },
+  "ari": {
+    "name": "Ari",
+    "description": "Quiet confidence and an easy smile.",
+    "style": "human",
+    "category": "people",
+    "expression": "calm",
+    "skin": "#8e5b43",
+    "hair": "#292d30",
+    "shirt": "#b58b75",
+    "pants": "#4e555e",
+    "accent": "#8e5b43",
+    "mat": "#b9b3a2",
+    "hair_style": "crop",
+    "personality": {
+      "breath_period": 5.05,
+      "breath_amount": 0.007,
+      "blink_interval": 4.3,
+      "wave_speed": 3.0,
+      "greeting_seconds": 2.4
+    }
+  },
+  "june": {
+    "name": "June",
+    "description": "Warm, thoughtful, and quietly curious.",
+    "style": "human",
+    "category": "people",
+    "expression": "calm",
+    "skin": "#bf8760",
+    "hair": "#553c32",
+    "shirt": "#b8a3c2",
+    "pants": "#635775",
+    "accent": "#bf8760",
+    "mat": "#b9b3a2",
+    "hair_style": "bob",
+    "accessory": "glasses",
+    "personality": {
+      "breath_period": 5.5,
+      "breath_amount": 0.009000000000000001,
+      "blink_interval": 4.8,
+      "wave_speed": 3.4,
+      "greeting_seconds": 2.4
+    }
+  },
+  "dot": {
+    "name": "Dot",
+    "description": "A small optimist with round spectacles.",
+    "style": "stick",
+    "category": "simple",
+    "expression": "curious",
+    "skin": "#f6f3e8",
+    "hair": "#3c6067",
+    "shirt": "#5f8990",
+    "pants": "#5f8990",
+    "accent": "#5f8990",
+    "mat": "#b6c1be",
+    "accessory": "glasses",
+    "body_width": 13,
+    "arm_width": 8,
+    "leg_width": 9,
+    "personality": {
+      "breath_period": 6.4,
+      "breath_amount": 0.007,
+      "blink_interval": 3.8,
+      "wave_speed": 2.6,
+      "greeting_seconds": 2.4
+    }
+  }
+}

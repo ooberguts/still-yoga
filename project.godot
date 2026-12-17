@@ -1,0 +1,34 @@
+; Still — a native desktop yoga and stretching companion.
+config_version=5
+
+[application]
+config/name="Still"
+config/version="0.4.0"
+run/main_scene="res://native/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/icon.svg"
+
+[display]
+window/size/viewport_width=1360
+window/size/viewport_height=920
+window/size/window_width_override=1360
+window/size/window_height_override=920
+window/size/min_width=1000
+window/size/min_height=720
+window/stretch/mode="canvas_items"
+window/energy_saving/keep_screen_on=true
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/vram_compression/import_etc2_astc=true
+textures/vram_compression/import_s3tc_bptc=true
+environment/defaults/default_clear_color=Color(0.969, 0.965, 0.949, 1)
+
+[audio]
+driver/enable_input=false
+general/text_to_speech=true
+
+[filesystem]
+import/blender/enabled=false

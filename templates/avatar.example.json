@@ -1,0 +1,24 @@
+{
+  "id": "rowan",
+  "profile": {
+    "name": "Rowan",
+    "description": "An easygoing guide in muted ocean colors.",
+    "style": "human",
+    "category": "people",
+    "expression": "calm",
+    "skin": "#8e5b43",
+    "hair": "#292d30",
+    "shirt": "#748f9b",
+    "pants": "#405966",
+    "accent": "#8e5b43",
+    "mat": "#b9b3a2",
+    "hair_style": "crop",
+    "personality": {
+      "breath_period": 5.05,
+      "breath_amount": 0.007,
+      "blink_interval": 4.3,
+      "wave_speed": 3.0,
+      "greeting_seconds": 2.4
+    }
+  }
+}

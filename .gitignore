@@ -1,0 +1,17 @@
+node_modules/
+releases/
+.runtime/
+.cache/
+test-results/
+.DS_Store
+.godot/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.p12
+*.pfx
+*.key
+*.pem
+export_credentials.cfg

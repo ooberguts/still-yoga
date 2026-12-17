@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Still avatar profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "profile"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,31}$"
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accent",
+        "category",
+        "description",
+        "expression",
+        "hair",
+        "mat",
+        "name",
+        "pants",
+        "shirt",
+        "skin",
+        "style"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "style": {
+          "enum": [
+            "bear",
+            "cat",
+            "fox",
+            "human",
+            "plant",
+            "rabbit",
+            "robot",
+            "stick"
+          ]
+        },
+        "category": {
+          "enum": [
+            "creatures",
+            "garden",
+            "people",
+            "robots",
+            "simple"
+          ]
+        },
+        "expression": {
+          "enum": [
+            "focused",
+            "calm",
+            "curious",
+            "happy"
+          ]
+        },
+        "hair_style": {
+          "enum": [
+            "bun",
+            "crop",
+            "bob",
+            "none"
+          ]
+        },
+        "accessory": {
+          "enum": [
+            "none",
+            "glasses"
+          ]
+        },
+        "head_shape": {
+          "enum": [
+            "round",
+            "visor"
+          ]
+        },
+        "shirt": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "hair": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "skin": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "pants": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "mat": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "body_width": {
+          "type": "number",
+          "minimum": 9,
+          "maximum": 40
+        },
+        "arm_width": {
+          "type": "number",
+          "minimum": 6,
+          "maximum": 16
+        },
+        "leg_width": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 24
+        },
+        "personality": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "breath_period": {
+              "type": "number",
+              "minimum": 3.5,
+              "maximum": 8
+            },
+            "breath_amount": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.012
+            },
+            "blink_interval": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 8
+            },
+            "wave_speed": {
+              "type": "number",
+              "minimum": 2,
+              "maximum": 5
+            },
+            "greeting_seconds": {
+              "type": "number",
+              "minimum": 1.5,
+              "maximum": 3.5
+            }
+          }
+        },
+        "head_scale": {
+          "type": "number",
+          "minimum": 0.8,
+          "maximum": 1.2
+        },
+        "body_shape": {
+          "enum": [
+            "neutral",
+            "feminine",
+            "masculine"
+          ]
+        },
+        "eye_style": {
+          "enum": [
+            "dots",
+            "oval",
+            "soft"
+          ]
+        },
+        "mouth_style": {
+          "enum": [
+            "soft",
+            "smile",
+            "neutral"
+          ]
+        },
+        "face_detail": {
+          "enum": [
+            "none",
+            "freckles",
+            "blush",
+            "brows"
+          ]
+        }
+      }
+    }
+  }
+}

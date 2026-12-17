@@ -1,0 +1,2592 @@
+{
+  "poses": {
+    "breathe": {
+      "name": "Arrive & breathe",
+      "art": "sit",
+      "area": "Settle in",
+      "entry": "Sit on a cushion or a chair. Let your hands rest comfortably.",
+      "cues": [
+        "Lengthen through the crown of your head.",
+        "Relax your shoulders and breathe naturally.",
+        "Let the breath find its own easy pace."
+      ],
+      "easier": "Sit in a chair with both feet supported.",
+      "source": "nccih",
+      "dynamic": false
+    },
+    "march": {
+      "name": "Easy walking warm-up",
+      "art": "stand",
+      "area": "Warm up",
+      "entry": "Stand with room to take small, easy steps.",
+      "cues": [
+        "Walk around your room or march gently in place.",
+        "Let your arms swing; keep the pace comfortable.",
+        "This is light movement, not a static stretch."
+      ],
+      "easier": "Walk slowly beside a stable support.",
+      "source": "mayo",
+      "dynamic": true
+    },
+    "side": {
+      "name": "Seated side reach",
+      "art": "side",
+      "area": "Side body",
+      "entry": "Sit tall. Rest one hand beside you and reach the other arm overhead.",
+      "cues": [
+        "Keep both sitting bones supported.",
+        "Reach up, then gently over; avoid collapsing forward.",
+        "Return through the center before changing sides."
+      ],
+      "easier": "Keep the reaching hand on your hip and make the movement smaller.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "dynamicSide": {
+      "name": "Dynamic side stretch",
+      "art": "side",
+      "area": "Side body",
+      "entry": "Sit tall with your legs comfortably crossed or on a chair.",
+      "cues": [
+        "Reach one arm overhead and gently lean away.",
+        "Return to the center, then alternate sides slowly.",
+        "Keep your hips grounded as your ribs lengthen."
+      ],
+      "easier": "Use a chair and a smaller reach.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "neck": {
+      "name": "Gentle neck stretch",
+      "art": "neck",
+      "area": "Neck",
+      "entry": "Sit upright and let both shoulders settle down.",
+      "cues": [
+        "Tilt your ear toward the indicated shoulder.",
+        "Keep the opposite shoulder relaxed and low.",
+        "Use a small range; do not pull on your head."
+      ],
+      "easier": "Use less tilt, or keep the head neutral.",
+      "source": "nhs",
+      "dynamic": false
+    },
+    "neckSequence": {
+      "name": "Neck stretch · three directions",
+      "art": "neck",
+      "area": "Neck",
+      "entry": "Sit tall. Start by softly tilting your head toward your right shoulder.",
+      "cues": [
+        "First 15 seconds: tilt gently to the right.",
+        "Next 15 seconds: return through center and tilt left.",
+        "Last 15 seconds: return to center and lower your chin gently."
+      ],
+      "easier": "Keep your hands in your lap; never pull on your head.",
+      "source": "nhs",
+      "dynamic": false,
+      "parts": [
+        {
+          "duration": 15,
+          "name": "Neck stretch · right",
+          "art": "neck",
+          "side": "right"
+        },
+        {
+          "duration": 15,
+          "name": "Neck stretch · left",
+          "art": "neck",
+          "side": "left"
+        },
+        {
+          "duration": 15,
+          "name": "Neck stretch · forward",
+          "art": "neckForward"
+        }
+      ]
+    },
+    "neckForward": {
+      "name": "Gentle forward neck stretch",
+      "art": "neckForward",
+      "area": "Neck",
+      "entry": "Sit tall, then let your chin lower a little.",
+      "cues": [
+        "Lengthen the back of your neck.",
+        "Keep your shoulders relaxed; do not force your chin down.",
+        "Return to neutral slowly."
+      ],
+      "easier": "Make the movement very small.",
+      "source": "nhs",
+      "dynamic": false
+    },
+    "cat": {
+      "name": "Cat–cow",
+      "art": "cat",
+      "area": "Spine",
+      "entry": "Come to hands and knees, with a folded blanket under your knees if helpful.",
+      "cues": [
+        "Place hands under shoulders and knees under hips.",
+        "Slowly alternate a rounded back with a gentle chest opening.",
+        "Let the movement follow an unforced breath."
+      ],
+      "easier": "Try the seated version with hands on thighs.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "seatedCat": {
+      "name": "Seated cat–cow",
+      "art": "seatedCat",
+      "area": "Spine",
+      "entry": "Sit comfortably with your palms resting on your knees.",
+      "cues": [
+        "Round your back gently as you breathe out.",
+        "On the inhale, lift through your chest without throwing your head back.",
+        "Move slowly between these two shapes."
+      ],
+      "easier": "Sit in a chair and keep the movement small.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "seatedTwist": {
+      "name": "Seated twist",
+      "art": "seatedTwist",
+      "area": "Spine",
+      "entry": "Sit tall. Rest the opposite hand on your outer knee and the other hand behind you.",
+      "cues": [
+        "Turn gently toward the indicated side.",
+        "Grow tall before you turn; do not use your arms to force the twist.",
+        "Keep your breathing easy."
+      ],
+      "easier": "Keep both hands on your thighs and turn less.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "diagonal": {
+      "name": "Diagonal side stretch",
+      "art": "diagonal",
+      "area": "Side body",
+      "entry": "Sit tall. Reach the indicated-side arm up and over, with the other hand on the opposite knee.",
+      "cues": [
+        "Lean gently away from the reaching arm.",
+        "Turn your chest slightly toward the floor.",
+        "Keep both sitting bones supported."
+      ],
+      "easier": "Use a smaller side reach without the rotation.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "eagle": {
+      "name": "Eagle arms",
+      "art": "eagle",
+      "area": "Shoulders",
+      "entry": "Bring your arms forward and cross the indicated arm underneath the other.",
+      "cues": [
+        "Bend your elbows and bring the backs of your hands together.",
+        "Keep the shoulders down as the elbows lift a little.",
+        "Stay within a comfortable shoulder range."
+      ],
+      "easier": "Hug your shoulders instead of wrapping your arms.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "claspDynamic": {
+      "name": "Clasping neck stretch · dynamic",
+      "art": "neckForward",
+      "area": "Neck",
+      "entry": "Sit tall and rest your hands lightly behind your head.",
+      "cues": [
+        "Let the elbows come forward as the chin lowers gently.",
+        "Return slowly to a tall seat, then repeat.",
+        "Hands rest lightly; do not pull your head."
+      ],
+      "easier": "Keep hands in your lap and nod gently.",
+      "source": "nhs",
+      "dynamic": true
+    },
+    "claspHold": {
+      "name": "Clasping neck stretch · hold",
+      "art": "claspDown",
+      "area": "Neck",
+      "entry": "Sit tall, then lower your chin gently with hands resting lightly behind your head.",
+      "cues": [
+        "Let your elbows relax forward.",
+        "Keep the movement comfortable and breathe normally.",
+        "Avoid pushing or pulling on the neck."
+      ],
+      "easier": "Keep your hands in your lap.",
+      "source": "nhs",
+      "dynamic": false
+    },
+    "spineCircle": {
+      "name": "Spine mobilisation",
+      "art": "seatedCat",
+      "area": "Spine",
+      "entry": "Sit with your hands on your knees and a comfortable base.",
+      "cues": [
+        "Make small, slow circles with your chest over your hips.",
+        "Let the spine move gently rather than forcing the neck.",
+        "Change direction halfway through."
+      ],
+      "easier": "Use a chair and very small circles.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "chest": {
+      "name": "Seated chest opener",
+      "art": "chest",
+      "area": "Shoulders",
+      "entry": "Sit tall and rest your hands behind your hips.",
+      "cues": [
+        "Broaden through the collarbones.",
+        "Let your shoulders move gently back and down.",
+        "Keep the chin comfortable; avoid dropping the head back."
+      ],
+      "easier": "Keep your hands beside your hips.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "massage": {
+      "name": "Gentle self massage",
+      "art": "massage",
+      "area": "Shoulders",
+      "entry": "Sit comfortably and bring one hand to the opposite shoulder.",
+      "cues": [
+        "Use light pressure on the fleshy shoulder muscles.",
+        "Change hands halfway through.",
+        "Keep pressure away from the front of your neck."
+      ],
+      "easier": "Rest both hands on your shoulders without pressure.",
+      "source": "nhs",
+      "dynamic": true
+    },
+    "thread": {
+      "name": "Thread the needle",
+      "art": "thread",
+      "area": "Shoulders",
+      "entry": "From hands and knees, slide the indicated arm underneath the other arm.",
+      "cues": [
+        "Lower that shoulder toward a cushion or the mat.",
+        "Keep your hips approximately over your knees.",
+        "Support your head; do not place weight on your neck."
+      ],
+      "easier": "Stay higher, or use a seated shoulder hug.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "wrist": {
+      "name": "Wrist stretch",
+      "art": "wrist",
+      "area": "Wrists",
+      "entry": "Come to hands and knees. Begin with your fingers pointing forward.",
+      "cues": [
+        "Explore a small, comfortable forward and back weight shift.",
+        "If comfortable, rotate hands outward gradually and ease back.",
+        "Use very light pressure; stop if the wrists hurt."
+      ],
+      "easier": "Sit back and gently move unloaded wrists instead.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "dog": {
+      "name": "Walk the dog",
+      "art": "dog",
+      "area": "Legs",
+      "entry": "From hands and knees, tuck your toes and lift your hips up and back.",
+      "cues": [
+        "Keep your knees bent enough to lengthen your back.",
+        "Slowly alternate bending one knee and then the other.",
+        "Do not force your heels toward the floor."
+      ],
+      "easier": "Stay on hands and knees and move gently back toward the heels.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "lunge": {
+      "name": "Low lunge",
+      "art": "lunge",
+      "area": "Hips",
+      "entry": "Step the indicated foot forward and lower the opposite knee onto a folded blanket.",
+      "cues": [
+        "Place the front foot far enough forward to feel stable.",
+        "Keep your torso tall and hips facing forward.",
+        "Ease forward a little without sinking into the low back."
+      ],
+      "easier": "Keep hands on blocks or the front thigh; reduce depth.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "runner": {
+      "name": "Runner’s stretch",
+      "art": "runner",
+      "area": "Hamstrings",
+      "entry": "From a low lunge, move your hips back and gently lengthen the front leg.",
+      "cues": [
+        "Keep a soft bend in the front knee.",
+        "Hinge at the hips with hands on blocks or the floor.",
+        "Aim for a mild pull behind the front thigh."
+      ],
+      "easier": "Bend the front knee more and use blocks.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "lizard": {
+      "name": "Lizard pose",
+      "art": "lizard",
+      "area": "Hips",
+      "entry": "From low lunge, move the front foot slightly wider and bring both hands inside it.",
+      "cues": [
+        "Keep the back knee padded on the floor.",
+        "Stay on your hands rather than forcing onto your elbows.",
+        "Allow only a comfortable stretch in the front hip."
+      ],
+      "easier": "Use a shallow low lunge with your hands on blocks.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "sphinx": {
+      "name": "Sphinx",
+      "art": "sphinx",
+      "area": "Spine",
+      "entry": "Lower onto your belly and bring your forearms to the mat.",
+      "cues": [
+        "Place elbows under or a little ahead of your shoulders.",
+        "Let the chest lift gently while the pelvis stays heavy.",
+        "Reduce the lift if you feel compression in the low back."
+      ],
+      "easier": "Move elbows farther forward, or rest flat.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "proneTwist": {
+      "name": "Shoulder stretch & spine twist",
+      "art": "proneTwist",
+      "area": "Shoulders",
+      "entry": "Lie on your belly. Extend the indicated arm out to the side, then slowly roll away from it.",
+      "cues": [
+        "Use the other hand on the floor to control the movement.",
+        "Bend the upper knee and rest that foot behind you only if comfortable.",
+        "Keep this very small; avoid pressure in the shoulder joint."
+      ],
+      "easier": "Stay on your belly with your arm at a comfortable angle.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "puppy": {
+      "name": "Extended puppy pose",
+      "art": "puppy",
+      "area": "Shoulders",
+      "entry": "From hands and knees, walk your hands forward while keeping your hips over your knees.",
+      "cues": [
+        "Lower your chest gently toward the floor.",
+        "Rest your forehead on a cushion if helpful.",
+        "Keep the back of your neck long."
+      ],
+      "easier": "Keep your chest higher and rest forearms on a chair.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "butterfly": {
+      "name": "Butterfly forward fold",
+      "art": "butterfly",
+      "area": "Hips",
+      "entry": "Sit tall with the soles of your feet together and your knees opening outward.",
+      "cues": [
+        "Move your feet farther away if the knees feel crowded.",
+        "Hinge forward only as far as your hips comfortably allow.",
+        "Let the knees be supported; never press them down."
+      ],
+      "easier": "Sit on a cushion and support both knees with pillows.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "fold": {
+      "name": "One-legged forward bend",
+      "art": "fold",
+      "area": "Hamstrings",
+      "entry": "Sit with the indicated leg extended and the other foot near the inner thigh.",
+      "cues": [
+        "Bend the extended knee slightly.",
+        "Lengthen the spine and hinge forward from the hips.",
+        "Rest your hands where they reach without pulling."
+      ],
+      "easier": "Sit on a folded blanket and bend the extended knee more.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "straddle": {
+      "name": "Straddle forward fold",
+      "art": "straddle",
+      "area": "Legs",
+      "entry": "Sit tall and open your legs to a comfortable width.",
+      "cues": [
+        "Keep the knees softly bent if needed.",
+        "Walk your hands a little forward while keeping your spine long.",
+        "Stay upright if leaning forward feels strained."
+      ],
+      "easier": "Use a narrower leg position and sit on a cushion.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "twist": {
+      "name": "Reclining twist",
+      "art": "twist",
+      "area": "Spine",
+      "entry": "Lie on your back. Bring one knee across your body toward the indicated side.",
+      "cues": [
+        "Let the opposite arm open comfortably to the side.",
+        "Rest the knee on a pillow; avoid forcing it down.",
+        "Keep your neck comfortable and breathe gently."
+      ],
+      "easier": "Keep both knees bent and lower them only a little.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "figure": {
+      "name": "Reclining figure four",
+      "art": "figure",
+      "area": "Hips",
+      "entry": "Lie on your back with your knees bent. Cross the indicated ankle over the other thigh.",
+      "cues": [
+        "Keep the crossed foot gently flexed.",
+        "Hold behind the supporting thigh and draw it toward you.",
+        "Let your head and shoulders rest on the mat."
+      ],
+      "easier": "Leave the supporting foot on the floor.",
+      "source": "nhs-stretch",
+      "dynamic": false
+    },
+    "hamstring": {
+      "name": "Reclining hamstring stretch",
+      "art": "hamstring",
+      "area": "Hamstrings",
+      "entry": "Lie on your back and lift the indicated leg with a soft bend in the knee.",
+      "cues": [
+        "Hold behind your thigh, or use a strap around the foot.",
+        "Keep your head and shoulders supported.",
+        "Bring the leg only as far as a mild stretch allows."
+      ],
+      "easier": "Bend the lifted knee more; keep the other knee bent.",
+      "source": "nhs-stretch",
+      "dynamic": false
+    },
+    "child": {
+      "name": "Child’s pose",
+      "art": "child",
+      "area": "Rest",
+      "entry": "From hands and knees, ease your hips toward your heels and reach your hands forward.",
+      "cues": [
+        "Let your knees find a comfortable width.",
+        "Support your forehead on a cushion.",
+        "Rest with easy breathing; avoid forcing hips to heels."
+      ],
+      "easier": "Place a cushion between hips and heels, or rest on your back.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "rest": {
+      "name": "Rest & settle",
+      "art": "rest",
+      "area": "Rest",
+      "entry": "Lie comfortably on your back, or choose a supported seated position.",
+      "cues": [
+        "Let your arms rest with the palms comfortable.",
+        "Place a pillow under your knees if that feels better.",
+        "Release effort and let your breathing be natural."
+      ],
+      "easier": "Bend your knees with feet on the mat, or rest on your side.",
+      "source": "nccih",
+      "dynamic": false
+    },
+    "threadLeg": {
+      "name": "Thread the needle · leg to side",
+      "art": "threadLeg",
+      "area": "Shoulders",
+      "entry": "From hands and knees, extend the opposite leg out to the side, then slide the indicated arm underneath.",
+      "cues": [
+        "Keep the extended foot grounded and your hips supported.",
+        "Lower your shoulder gently onto the mat or a cushion.",
+        "Keep pressure off the neck."
+      ],
+      "easier": "Keep both knees on the floor instead.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "standingFold": {
+      "name": "Standing forward fold · bent knees",
+      "art": "standingFold",
+      "area": "Hamstrings",
+      "entry": "Stand with feet hip-width apart, bend your knees and hinge forward.",
+      "cues": [
+        "Let your torso rest toward your thighs.",
+        "Hold opposite elbows lightly and keep your knees soft.",
+        "Rise slowly with support if you feel dizzy."
+      ],
+      "easier": "Rest your hands on a chair and keep your head higher.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "squat": {
+      "name": "Yogi squat",
+      "art": "squat",
+      "area": "Hips",
+      "entry": "Stand with feet comfortably wide, turn toes slightly out and lower into a supported squat.",
+      "cues": [
+        "Keep your heels supported, using a rolled blanket if needed.",
+        "Bring your palms together without forcing the knees apart.",
+        "Keep your chest gently lifted."
+      ],
+      "easier": "Sit on a low, stable support instead of dropping into a deep squat.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "seatedCrossTwist": {
+      "name": "Seated twist · crossed knee",
+      "art": "crossTwist",
+      "area": "Spine",
+      "entry": "Sit with one leg extended. Cross the indicated foot over that leg and turn gently toward the bent knee.",
+      "cues": [
+        "Lengthen upward before rotating.",
+        "Place the rear hand behind you for light support.",
+        "Keep the twist comfortable without levering the elbow."
+      ],
+      "easier": "Use an easy cross-legged seat and a smaller turn.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "kneeHug": {
+      "name": "Knee hug",
+      "art": "kneeHug",
+      "area": "Hips",
+      "entry": "Lie on your back and gently bring both knees toward your chest.",
+      "cues": [
+        "Hold the shins or behind the thighs.",
+        "Let the shoulders and head stay supported.",
+        "Keep the knees only as close as feels comfortable."
+      ],
+      "easier": "Hold one leg at a time or keep both feet on the mat.",
+      "source": "nhs-stretch",
+      "dynamic": false
+    },
+    "bridge": {
+      "name": "Dynamic shoulder bridge",
+      "art": "bridge",
+      "area": "Rest",
+      "entry": "Lie on your back with knees bent and feet hip-width apart.",
+      "cues": [
+        "Press into the feet and gently lift your hips.",
+        "Keep weight through your shoulders, not your neck.",
+        "Lower slowly, then repeat without forcing height."
+      ],
+      "easier": "Make the lift very small, or simply tilt the pelvis gently.",
+      "source": "nccih",
+      "dynamic": true
+    },
+    "supineReach": {
+      "name": "Reclining full-body reach",
+      "art": "supineReach",
+      "area": "Rest",
+      "entry": "Lie on your back and lengthen your arms overhead and your legs away.",
+      "cues": [
+        "Reach gently in both directions.",
+        "Keep a comfortable curve in your lower back.",
+        "Bend your knees or lower your arms if needed."
+      ],
+      "easier": "Keep your arms beside your body and your knees bent.",
+      "source": "nccih",
+      "dynamic": false
+    },
+    "shoulderCircles": {
+      "name": "Mindful shoulder circles",
+      "art": "shoulderCircles",
+      "area": "Spine",
+      "entry": "Sit tall and let your arms rest easily.",
+      "cues": [
+        "Slowly lift, roll back and lower your shoulders.",
+        "Use an easy circle without forcing your neck.",
+        "Keep the breath natural."
+      ],
+      "easier": "Make the circles smaller.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "angel": {
+      "name": "Angel wings",
+      "art": "angel",
+      "area": "Shoulders",
+      "entry": "Sit tall with elbows bent out to the sides.",
+      "cues": [
+        "Open your chest gently as the elbows move back.",
+        "Bring the forearms and elbows toward each other in front.",
+        "Alternate slowly without shrugging."
+      ],
+      "easier": "Keep the elbows lower and use a smaller range.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "thoracic": {
+      "name": "Thoracic rotation",
+      "art": "thoracic",
+      "area": "Spine",
+      "entry": "From hands and knees, rest the indicated hand lightly behind your head.",
+      "cues": [
+        "Turn the bent elbow toward the ceiling as the chest opens.",
+        "Return the elbow toward the opposite wrist, then repeat.",
+        "Keep hips steady and avoid pulling on the neck."
+      ],
+      "easier": "Keep both hands down and make a small chest rotation.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "locust": {
+      "name": "Locust pose",
+      "art": "locust",
+      "area": "Spine",
+      "entry": "Lie on your belly with arms reaching behind you.",
+      "cues": [
+        "Lengthen through the legs and lift the chest a little.",
+        "Clasp hands only if your shoulders are comfortable.",
+        "Keep the back of your neck long; a low lift is enough."
+      ],
+      "easier": "Keep legs and hands resting on the mat.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "heartTwist": {
+      "name": "Heart opener & easy twist",
+      "art": "heartTwist",
+      "area": "Shoulders",
+      "entry": "Sit on your heels or on a cushion and clasp your hands behind your back.",
+      "cues": [
+        "Let your chest open without forcing the shoulders.",
+        "Turn gently toward one side and then the other.",
+        "Return through the center between turns."
+      ],
+      "easier": "Sit on a chair and keep hands on your hips.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "camelShake": {
+      "name": "Dynamic camel & leg shake",
+      "art": "camelShake",
+      "area": "Shoulders",
+      "entry": "Sit with your legs extended and hands on the floor behind your hips.",
+      "cues": [
+        "Bend your knees and lift your hips a little while opening the chest.",
+        "Lower slowly, extend your legs again and shake them gently.",
+        "Repeat without dropping your head back."
+      ],
+      "easier": "Keep your hips down and alternate a gentle chest opening with relaxed legs.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "bridgeHold": {
+      "name": "Shoulder bridge",
+      "art": "bridge",
+      "area": "Rest",
+      "entry": "Lie on your back with knees bent and feet hip-width apart.",
+      "cues": [
+        "Press into the feet and gently lift your hips.",
+        "Keep weight through your shoulders, not your neck.",
+        "Keep the hips gently lifted and breathe easily. Lower slowly when the hold ends."
+      ],
+      "easier": "Make the lift very small, or simply tilt the pelvis gently.",
+      "source": "nccih",
+      "dynamic": false
+    },
+    "seatedTwistBoth": {
+      "name": "Seated twist · both sides",
+      "art": "seatedTwist",
+      "area": "Spine",
+      "entry": "Sit tall with your hands resting lightly on your knees.",
+      "cues": [
+        "First 15 seconds: turn gently to the right.",
+        "Return through the center, then turn left for 15 seconds.",
+        "Lengthen upward; never force the turn."
+      ],
+      "easier": "Keep both hands on your thighs and turn less.",
+      "source": "yj",
+      "dynamic": true,
+      "parts": [
+        {
+          "duration": 15,
+          "name": "Seated twist · right",
+          "art": "seatedTwist"
+        },
+        {
+          "duration": 15,
+          "name": "Seated twist · left",
+          "art": "seatedTwist",
+          "side": "left"
+        }
+      ]
+    },
+    "twistedLunge": {
+      "name": "Twisted low lunge",
+      "art": "twistedLunge",
+      "area": "Hips",
+      "entry": "Bring the indicated foot forward in a wide low lunge, with the back knee padded.",
+      "cues": [
+        "Place the opposite hand on a block or the mat.",
+        "Turn your chest gently toward the front leg and reach the indicated arm upward.",
+        "Keep the back knee down and breathe comfortably."
+      ],
+      "easier": "Keep the upper hand on the front thigh and rotate less.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "camelKneeling": {
+      "name": "Dynamic camel",
+      "art": "camelKneeling",
+      "area": "Shoulders",
+      "entry": "Kneel with a folded blanket under your knees and begin sitting toward your heels.",
+      "cues": [
+        "Rise gently to a tall kneel and open through the chest.",
+        "Reach one arm overhead as comfortable, then lower slowly.",
+        "Alternate sides without throwing your head back."
+      ],
+      "easier": "Stay seated on your heels or a chair and make a small chest opening.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "twistDynamic": {
+      "name": "Seated twist · dynamic",
+      "art": "twistDynamic",
+      "area": "Spine",
+      "entry": "Sit tall with your legs comfortably crossed.",
+      "cues": [
+        "Reach both arms upward, then turn gently to one side as the hands lower.",
+        "Return through center and reach upward again.",
+        "Alternate sides slowly with an easy breath."
+      ],
+      "easier": "Keep hands on your thighs and turn less.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "sideBoth": {
+      "name": "Side stretch · right & left",
+      "art": "side",
+      "area": "Side body",
+      "entry": "Sit tall and reach the right arm overhead.",
+      "cues": [
+        "First half: lean gently to the left with the right arm overhead.",
+        "Return through center, then reach the left arm overhead and lean right.",
+        "Keep both hips grounded and breathe naturally."
+      ],
+      "easier": "Keep the reaching hand on your hip and make the movement smaller.",
+      "source": "yj",
+      "dynamic": false,
+      "parts": [
+        {
+          "duration": 15,
+          "name": "Side stretch · right arm overhead",
+          "art": "side"
+        },
+        {
+          "duration": 15,
+          "name": "Side stretch · left arm overhead",
+          "art": "side",
+          "side": "left"
+        }
+      ]
+    },
+    "calfKneeling": {
+      "name": "Kneeling calf stretch",
+      "art": "calfKneeling",
+      "area": "Spine",
+      "entry": "Come to hands and knees and extend the indicated leg behind you with toes tucked.",
+      "cues": [
+        "Keep that knee softly straight and the toes grounded.",
+        "Ease your weight backward until you feel a mild calf stretch.",
+        "Keep your hips level without forcing the heel down."
+      ],
+      "easier": "Use a standing wall-supported calf stretch instead.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "wristSeated": {
+      "name": "Wrist stretch & mobilisation",
+      "art": "wristSeated",
+      "area": "Wrists",
+      "entry": "Sit comfortably and reach your arms forward.",
+      "cues": [
+        "Gently open and close your hands and circle the wrists.",
+        "Stretch one palm lightly with the other hand, then change sides.",
+        "Keep pressure light and avoid any painful range."
+      ],
+      "easier": "Move the wrists without using the other hand to assist.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "squatTwist": {
+      "name": "Yogi squat with twist",
+      "art": "squatTwist",
+      "area": "Hips",
+      "entry": "Lower into a comfortable supported squat.",
+      "cues": [
+        "First third: settle with your palms together.",
+        "Next third: place the left hand down and open the right arm upward.",
+        "Last third: return through center and open to the left."
+      ],
+      "easier": "Sit on a low support and keep the turns small.",
+      "source": "yj",
+      "dynamic": false,
+      "parts": [
+        {
+          "duration": 15,
+          "name": "Settle into the squat",
+          "art": "squat"
+        },
+        {
+          "duration": 15,
+          "name": "Open to your right",
+          "art": "squatTwist"
+        },
+        {
+          "duration": 15,
+          "name": "Open to your left",
+          "art": "squatTwist",
+          "side": "left"
+        }
+      ]
+    },
+    "seatedForward": {
+      "name": "Seated forward bend",
+      "art": "seatedForward",
+      "area": "Hamstrings",
+      "entry": "Sit tall with both legs extended and knees softly bent.",
+      "cues": [
+        "Hinge forward from your hips and keep the spine long.",
+        "Let your hands rest wherever they reach.",
+        "Avoid pulling yourself toward your toes."
+      ],
+      "easier": "Sit on a folded blanket and bend both knees more.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "childTwist": {
+      "name": "Child’s pose twist",
+      "art": "childTwist",
+      "area": "Shoulders",
+      "entry": "Begin in child’s pose, with your hips easing toward your heels.",
+      "cues": [
+        "Slide the indicated arm beneath the other arm.",
+        "Rest that shoulder and your head on a cushion or the mat.",
+        "Keep the hips heavy and avoid pressure on your neck."
+      ],
+      "easier": "Keep your torso higher and rest your forearms on a cushion.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "sideWave": {
+      "name": "Side wave stretch",
+      "art": "sideWave",
+      "area": "Spine",
+      "entry": "Come to hands and knees with a comfortable, neutral spine.",
+      "cues": [
+        "Slowly shift the ribs and hips from side to side.",
+        "Let the torso make a gentle wave without forcing the neck.",
+        "Keep hands and knees grounded and breathe naturally."
+      ],
+      "easier": "Make the movement smaller, or rest in child’s pose.",
+      "source": "yj",
+      "dynamic": true,
+      "viewNote": "Top view: the ribs shift sideways while the hands and knees stay grounded."
+    },
+    "lungeCircle": {
+      "name": "Low lunge arm circles",
+      "art": "twistedLunge",
+      "area": "Hips",
+      "entry": "Step the indicated foot forward and pad the opposite knee.",
+      "cues": [
+        "Place the opposite hand down on a block or the mat.",
+        "Sweep the indicated arm forward, overhead and back in a comfortable circle.",
+        "Let the chest turn gently without forcing the shoulder."
+      ],
+      "easier": "Keep the hand on the front thigh and make a small chest turn.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "miniWild": {
+      "name": "Forward bend to mini wild thing",
+      "art": "miniWild",
+      "area": "Hamstrings",
+      "entry": "Sit with the indicated leg extended and the other leg bent, with its shin resting on the mat.",
+      "cues": [
+        "Fold gently over the extended leg.",
+        "Return upright, place the supporting hand behind you and lift the hips slightly as the other arm reaches overhead.",
+        "Lower slowly and repeat; use a small lift."
+      ],
+      "easier": "Keep your hips on the mat and alternate a small fold with a seated chest opening.",
+      "source": "yj",
+      "dynamic": true,
+      "frames": [
+        "fold",
+        "miniWild"
+      ]
+    },
+    "sideLeg": {
+      "name": "Seated side stretch · leg extended",
+      "art": "sideLeg",
+      "area": "Side body",
+      "entry": "Sit with the indicated leg extended and the other leg bent toward the inner thigh.",
+      "cues": [
+        "Reach the opposite arm overhead and lean toward the extended leg.",
+        "Keep both sitting bones supported.",
+        "Use the lower forearm on your thigh for light support."
+      ],
+      "easier": "Bend the extended knee and use a smaller side bend.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "hipRotation": {
+      "name": "90/90 hip rotation",
+      "art": "hipRotation",
+      "area": "Hips",
+      "entry": "Sit with knees bent and feet comfortably wide, with hands behind you for support.",
+      "cues": [
+        "Lower both knees toward one side within a comfortable range.",
+        "Return through the center and lower toward the other side.",
+        "Move slowly without forcing either knee to the floor."
+      ],
+      "easier": "Use small side-to-side knee movements.",
+      "source": "yj",
+      "dynamic": true
+    },
+    "hipOpener": {
+      "name": "Low lunge hip opener",
+      "art": "hipOpener",
+      "area": "Hips",
+      "entry": "From a low lunge, move the front foot a little wider and turn the toes slightly outward.",
+      "cues": [
+        "Keep the back knee padded and the opposite hand supported.",
+        "Let the front knee open gently in the same direction as the toes.",
+        "Rest the hand on the thigh without pressing the joint."
+      ],
+      "easier": "Use a shallow, upright low lunge.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "pigeon": {
+      "name": "Half pigeon pose",
+      "art": "pigeon",
+      "area": "Rest",
+      "entry": "From hands and knees, bring the indicated knee forward and extend the other leg behind you.",
+      "cues": [
+        "Keep the front foot close enough that the knee is comfortable.",
+        "Support the front hip with a cushion before folding forward.",
+        "Keep the pelvis level; use a reclining figure four if the knee feels strained."
+      ],
+      "easier": "Use the reclining figure-four stretch instead.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "downDog": {
+      "name": "Downward-facing dog",
+      "art": "downDog",
+      "area": "Legs",
+      "entry": "From hands and knees, tuck your toes and lift your hips up and back.",
+      "cues": [
+        "Press through your hands and lift your hips up and back.",
+        "Keep knees soft enough to lengthen the spine.",
+        "Breathe easily without forcing the heels down."
+      ],
+      "easier": "Stay on hands and knees and move gently back toward the heels.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "singleKnee": {
+      "name": "Knee to chest",
+      "art": "singleKnee",
+      "area": "Hips",
+      "entry": "Lie on your back and bring the indicated knee gently toward your chest.",
+      "cues": [
+        "Hold the shin or behind the thigh.",
+        "Let the other leg rest long, or keep that knee bent.",
+        "Keep your head and shoulders supported."
+      ],
+      "easier": "Keep the other foot on the floor and bring the knee less close.",
+      "source": "nhs-stretch",
+      "dynamic": false
+    },
+    "happyBaby": {
+      "name": "Happy baby",
+      "art": "happyBaby",
+      "area": "Hips",
+      "entry": "Lie on your back and bring both knees toward your chest.",
+      "cues": [
+        "Let the knees open comfortably and bring the soles of your feet toward the ceiling.",
+        "Hold behind the thighs, the ankles or the outer feet without straining.",
+        "Keep the shoulders and head on the mat."
+      ],
+      "easier": "Hold behind your thighs and keep the knees closer together.",
+      "source": "nhs-stretch",
+      "dynamic": false
+    },
+    "halfNeck": {
+      "name": "Half neck circles",
+      "art": "neckForward",
+      "area": "Neck",
+      "entry": "Sit tall, relax your shoulders and lower your chin gently.",
+      "cues": [
+        "Slowly move the chin across the front from one side toward the other.",
+        "Return along the same gentle half-circle.",
+        "Keep the head out of a deep backward tilt."
+      ],
+      "easier": "Use tiny movements or keep the head neutral.",
+      "source": "nhs",
+      "dynamic": true
+    },
+    "childRoll": {
+      "name": "Child’s pose roll-ups",
+      "art": "child",
+      "area": "Rest",
+      "entry": "Begin in child’s pose with palms resting forward.",
+      "cues": [
+        "Slowly roll forward toward hands and knees, rounding the spine gently.",
+        "Ease the hips back toward the heels and return to child’s pose.",
+        "Repeat without putting pressure on the neck."
+      ],
+      "easier": "Stay in supported child’s pose or make a small seated spinal movement.",
+      "source": "yj",
+      "dynamic": true,
+      "frames": [
+        "child",
+        "cat"
+      ]
+    },
+    "crossFold": {
+      "name": "Cross-legged forward bend",
+      "art": "crossFold",
+      "area": "Hips",
+      "entry": "Sit with your legs comfortably crossed, then walk your hands forward.",
+      "cues": [
+        "First 20 seconds: fold gently forward through the center.",
+        "Next 30 seconds: walk the hands a little toward the right.",
+        "Last 30 seconds: return through center and walk the hands left."
+      ],
+      "easier": "Sit on a cushion and rest the forearms on a chair.",
+      "source": "yj",
+      "dynamic": false,
+      "parts": [
+        {
+          "duration": 20,
+          "name": "Forward fold · center",
+          "art": "crossFold"
+        },
+        {
+          "duration": 30,
+          "name": "Walk hands to the right",
+          "art": "crossFoldSide",
+          "side": "right"
+        },
+        {
+          "duration": 30,
+          "name": "Walk hands to the left",
+          "art": "crossFoldSide",
+          "side": "left"
+        }
+      ]
+    },
+    "chestFloor": {
+      "name": "Chest & shoulder opener",
+      "art": "chestFloor",
+      "area": "Shoulders",
+      "entry": "Sit with your knees bent, feet grounded and hands behind your hips.",
+      "cues": [
+        "Keep the hips resting on the mat.",
+        "Broaden through the collarbones as the shoulders move gently back.",
+        "Keep the chin comfortable and avoid dropping the head back."
+      ],
+      "easier": "Keep the hands closer to your hips and make the opening smaller.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "crossFoldStatic": {
+      "name": "Cross-legged forward bend",
+      "art": "crossFold",
+      "area": "Hips",
+      "entry": "Sit with your legs comfortably crossed, then walk your hands forward.",
+      "cues": [
+        "Sit tall, then hinge gently forward from your hips.",
+        "Rest your hands ahead of you and soften your shoulders.",
+        "Keep breathing comfortably."
+      ],
+      "easier": "Sit on a cushion and rest the forearms on a chair.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "neckSequenceLong": {
+      "name": "Neck stretch · three directions",
+      "art": "neck",
+      "area": "Neck",
+      "entry": "Sit tall. Start by softly tilting your head toward your right shoulder.",
+      "cues": [
+        "First 20 seconds: gently tilt toward the right shoulder.",
+        "Next 20 seconds: return through center and tilt left.",
+        "Last 20 seconds: return to center and gently lower your chin."
+      ],
+      "easier": "Keep your hands in your lap; never pull on your head.",
+      "source": "nhs",
+      "dynamic": false,
+      "parts": [
+        {
+          "duration": 20,
+          "name": "Neck stretch · right",
+          "art": "neck",
+          "side": "right"
+        },
+        {
+          "duration": 20,
+          "name": "Neck stretch · left",
+          "art": "neck",
+          "side": "left"
+        },
+        {
+          "duration": 20,
+          "name": "Neck stretch · forward",
+          "art": "neckForward"
+        }
+      ]
+    },
+    "lungeQuad": {
+      "name": "Low lunge quad stretch",
+      "art": "lungeQuad",
+      "area": "Hips",
+      "entry": "Place the indicated foot in front in a padded low lunge. Keep that knee over the ankle.",
+      "cues": [
+        "Support yourself with one hand on a block or the floor.",
+        "If comfortable, bend the back knee and reach for that foot with the opposite hand.",
+        "Keep the reach gentle; release the foot slowly before changing position."
+      ],
+      "easier": "Keep the back foot down and stay in a supported low lunge.",
+      "source": "yj",
+      "dynamic": false
+    },
+    "dogWaves": {
+      "name": "Downward dog waves",
+      "art": "downDog",
+      "area": "Legs",
+      "entry": "Start in a comfortable downward dog with bent knees.",
+      "cues": [
+        "Slowly rise onto the balls of your feet.",
+        "Bend your knees and let the spine round gently as you shift forward.",
+        "Ease back toward downward dog without forcing the shoulders."
+      ],
+      "easier": "Stay on hands and knees and do small cat–cow movements.",
+      "source": "yj",
+      "dynamic": true,
+      "frames": [
+        "downDog",
+        "dogWave"
+      ]
+    }
+  },
+  "focuses": [
+    {
+      "id": "full",
+      "name": "Full body",
+      "symbol": "✳",
+      "description": "A little of everything"
+    },
+    {
+      "id": "hips",
+      "name": "Hips",
+      "symbol": "◒",
+      "description": "Make space around the hips"
+    },
+    {
+      "id": "shoulders",
+      "name": "Neck & shoulders",
+      "symbol": "⌁",
+      "description": "Unwind your upper body"
+    },
+    {
+      "id": "legs",
+      "name": "Legs & hamstrings",
+      "symbol": "↟",
+      "description": "Lengthen and release"
+    },
+    {
+      "id": "calm",
+      "name": "Wind down",
+      "symbol": "☾",
+      "description": "Slow, supported movement"
+    }
+  ],
+  "sources": [
+    {
+      "id": "mayo",
+      "title": "Mayo Clinic · Stretching essentials",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20047931",
+      "note": "Warm muscles first; use smooth movement, normal breathing, roughly 30-second holds and equal attention to both sides."
+    },
+    {
+      "id": "nhs",
+      "title": "NHS · Flexibility exercises",
+      "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/",
+      "note": "Gentle neck and whole-body mobility; build gradually within a comfortable range."
+    },
+    {
+      "id": "nhs-stretch",
+      "title": "NHS · Stretching after exercise",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "note": "Technique references for reclining hamstring and figure-four stretches."
+    },
+    {
+      "id": "yj",
+      "title": "Yoga Journal · Beginner pose library",
+      "url": "https://www.yogajournal.com/poses/poses-by-level/beginners-poses/",
+      "note": "Pose references for seated, kneeling and reclining yoga movements. Written cues and diagrams in Still are original."
+    },
+    {
+      "id": "nccih",
+      "title": "NCCIH · Yoga effectiveness and safety",
+      "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety",
+      "note": "General yoga evidence and limitations. The routine builder is a sequencing tool, not a clinically validated program or treatment."
+    }
+  ],
+  "blocks": [
+    {
+      "id": "seatedCat",
+      "stage": 0,
+      "poses": [
+        [
+          "seatedCat"
+        ]
+      ],
+      "tags": [
+        "full",
+        "shoulders",
+        "calm"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "side",
+      "stage": 0,
+      "poses": [
+        [
+          "side",
+          "right"
+        ],
+        [
+          "side",
+          "left"
+        ]
+      ],
+      "tags": [
+        "full",
+        "shoulders"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "neck",
+      "stage": 0,
+      "poses": [
+        [
+          "neck",
+          "right"
+        ],
+        [
+          "neck",
+          "left"
+        ]
+      ],
+      "tags": [
+        "shoulders",
+        "calm"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "chest",
+      "stage": 0,
+      "poses": [
+        [
+          "chest"
+        ]
+      ],
+      "tags": [
+        "shoulders",
+        "full"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "eagle",
+      "stage": 0,
+      "poses": [
+        [
+          "eagle",
+          "right"
+        ],
+        [
+          "eagle",
+          "left"
+        ]
+      ],
+      "tags": [
+        "shoulders"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "cat",
+      "stage": 1,
+      "poses": [
+        [
+          "cat"
+        ]
+      ],
+      "tags": [
+        "full",
+        "hips",
+        "calm"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "thread",
+      "stage": 1,
+      "poses": [
+        [
+          "thread",
+          "right"
+        ],
+        [
+          "thread",
+          "left"
+        ]
+      ],
+      "tags": [
+        "shoulders",
+        "full"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "lunge",
+      "stage": 2,
+      "poses": [
+        [
+          "lunge",
+          "right"
+        ],
+        [
+          "lunge",
+          "left"
+        ]
+      ],
+      "tags": [
+        "hips",
+        "full",
+        "legs"
+      ],
+      "gentle": false
+    },
+    {
+      "id": "runner",
+      "stage": 2,
+      "poses": [
+        [
+          "runner",
+          "right"
+        ],
+        [
+          "runner",
+          "left"
+        ]
+      ],
+      "tags": [
+        "legs",
+        "full"
+      ],
+      "gentle": false
+    },
+    {
+      "id": "butterfly",
+      "stage": 3,
+      "poses": [
+        [
+          "butterfly"
+        ]
+      ],
+      "tags": [
+        "hips",
+        "calm",
+        "full"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "fold",
+      "stage": 3,
+      "poses": [
+        [
+          "fold",
+          "right"
+        ],
+        [
+          "fold",
+          "left"
+        ]
+      ],
+      "tags": [
+        "legs"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "figure",
+      "stage": 4,
+      "poses": [
+        [
+          "figure",
+          "right"
+        ],
+        [
+          "figure",
+          "left"
+        ]
+      ],
+      "tags": [
+        "hips",
+        "full",
+        "calm"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "hamstring",
+      "stage": 4,
+      "poses": [
+        [
+          "hamstring",
+          "right"
+        ],
+        [
+          "hamstring",
+          "left"
+        ]
+      ],
+      "tags": [
+        "legs",
+        "full"
+      ],
+      "gentle": true
+    },
+    {
+      "id": "twist",
+      "stage": 4,
+      "poses": [
+        [
+          "twist",
+          "right"
+        ],
+        [
+          "twist",
+          "left"
+        ]
+      ],
+      "tags": [
+        "calm",
+        "full"
+      ],
+      "gentle": true
+    }
+  ],
+  "presets": [
+    {
+      "id": "mady-full",
+      "title": "The daily full-body stretch",
+      "subtitle": "Mady Morrison · 15 Min. Full Body Stretch · DAY 7",
+      "kind": "mady",
+      "focus": [
+        "full"
+      ],
+      "color": "clay",
+      "hero": "side",
+      "video": "g_tea8ZNk5A",
+      "sourceStart": 11,
+      "sourceEnd": 961,
+      "sequence": [
+        [
+          "dynamicSide",
+          30
+        ],
+        [
+          "neckSequence",
+          45
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "thread",
+          30,
+          "right"
+        ],
+        [
+          "thread",
+          30,
+          "left"
+        ],
+        [
+          "wrist",
+          45
+        ],
+        [
+          "dog",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "right"
+        ],
+        [
+          "runner",
+          30,
+          "right"
+        ],
+        [
+          "lizard",
+          30,
+          "right"
+        ],
+        [
+          "lunge",
+          30,
+          "left"
+        ],
+        [
+          "runner",
+          30,
+          "left"
+        ],
+        [
+          "lizard",
+          30,
+          "left"
+        ],
+        [
+          "sphinx",
+          30
+        ],
+        [
+          "proneTwist",
+          30,
+          "right"
+        ],
+        [
+          "proneTwist",
+          30,
+          "left"
+        ],
+        [
+          "puppy",
+          30
+        ],
+        [
+          "butterfly",
+          30
+        ],
+        [
+          "fold",
+          30,
+          "right"
+        ],
+        [
+          "fold",
+          30,
+          "left"
+        ],
+        [
+          "straddle",
+          30
+        ],
+        [
+          "twist",
+          30,
+          "right"
+        ],
+        [
+          "twist",
+          30,
+          "left"
+        ]
+      ],
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "rank": 1,
+      "views": "105M",
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-back",
+      "title": "Back stretch & recovery",
+      "subtitle": "Mady Morrison · Back Pain Relief Stretches · 10 min. Yoga for Relaxation & Recovery",
+      "kind": "mady",
+      "focus": [
+        "calm"
+      ],
+      "color": "sage",
+      "hero": "child",
+      "video": "2eA2Koq6pTI",
+      "sourceStart": 10,
+      "sourceEnd": 675,
+      "sequence": [
+        [
+          "child",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "threadLeg",
+          30,
+          "right"
+        ],
+        [
+          "threadLeg",
+          30,
+          "left"
+        ],
+        [
+          "sphinx",
+          30
+        ],
+        [
+          "standingFold",
+          30
+        ],
+        [
+          "squat",
+          30
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "right"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "left"
+        ],
+        [
+          "kneeHug",
+          30
+        ],
+        [
+          "bridge",
+          30
+        ],
+        [
+          "figure",
+          30,
+          "right"
+        ],
+        [
+          "figure",
+          30,
+          "left"
+        ],
+        [
+          "supineReach",
+          15
+        ],
+        [
+          "twist",
+          30,
+          "right"
+        ],
+        [
+          "twist",
+          30,
+          "left"
+        ],
+        [
+          "rest",
+          30
+        ]
+      ],
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "rank": 2,
+      "views": "24M",
+      "sourceFirstHold": 20,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-neck",
+      "title": "Neck, shoulders & a little ease",
+      "subtitle": "Mady Morrison · Stretches for Neck, Shoulder & Upper Back",
+      "kind": "mady",
+      "focus": [
+        "shoulders"
+      ],
+      "color": "sage",
+      "hero": "eagle",
+      "video": "s-7lyvblFNI",
+      "sourceStart": 0,
+      "sourceEnd": 603,
+      "sequence": [
+        [
+          "seatedCat",
+          60
+        ],
+        [
+          "seatedTwist",
+          30,
+          "right"
+        ],
+        [
+          "diagonal",
+          30,
+          "right"
+        ],
+        [
+          "eagle",
+          30,
+          "right"
+        ],
+        [
+          "seatedTwist",
+          30,
+          "left"
+        ],
+        [
+          "diagonal",
+          30,
+          "left"
+        ],
+        [
+          "eagle",
+          30,
+          "left"
+        ],
+        [
+          "claspDynamic",
+          30
+        ],
+        [
+          "claspHold",
+          30
+        ],
+        [
+          "spineCircle",
+          30
+        ],
+        [
+          "neck",
+          30,
+          "right"
+        ],
+        [
+          "neck",
+          30,
+          "left"
+        ],
+        [
+          "chest",
+          45
+        ],
+        [
+          "massage",
+          30
+        ]
+      ],
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "rank": 3,
+      "views": "23M",
+      "sourceFirstHold": 8,
+      "initialSetup": 8
+    },
+    {
+      "id": "mady-full30",
+      "title": "Gentle full-body stretch · longer practice",
+      "subtitle": "Mady Morrison · Gentle full-body stretch · longer practice",
+      "kind": "mady",
+      "focus": [
+        "full"
+      ],
+      "color": "clay",
+      "hero": "twistDynamic",
+      "video": "CY6QP4ofwx4",
+      "sourceStart": 13,
+      "sourceEnd": 1653,
+      "sequence": [
+        [
+          "twistDynamic",
+          30
+        ],
+        [
+          "sideBoth",
+          30
+        ],
+        [
+          "spineCircle",
+          30
+        ],
+        [
+          "neck",
+          30,
+          "right"
+        ],
+        [
+          "neck",
+          30,
+          "left"
+        ],
+        [
+          "calfKneeling",
+          30,
+          "right"
+        ],
+        [
+          "calfKneeling",
+          30,
+          "left"
+        ],
+        [
+          "wristSeated",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "thread",
+          30,
+          "right"
+        ],
+        [
+          "thread",
+          30,
+          "left"
+        ],
+        [
+          "child",
+          30
+        ],
+        [
+          "sphinx",
+          30
+        ],
+        [
+          "proneTwist",
+          30,
+          "right"
+        ],
+        [
+          "proneTwist",
+          30,
+          "left"
+        ],
+        [
+          "dog",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "right"
+        ],
+        [
+          "twistedLunge",
+          45,
+          "right"
+        ],
+        [
+          "lunge",
+          30,
+          "left"
+        ],
+        [
+          "twistedLunge",
+          45,
+          "left"
+        ],
+        [
+          "standingFold",
+          30
+        ],
+        [
+          "squatTwist",
+          45
+        ],
+        [
+          "butterfly",
+          45
+        ],
+        [
+          "seatedForward",
+          30
+        ],
+        [
+          "fold",
+          30,
+          "right"
+        ],
+        [
+          "fold",
+          30,
+          "left"
+        ],
+        [
+          "straddle",
+          30
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "right"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "left"
+        ],
+        [
+          "bridgeHold",
+          30
+        ],
+        [
+          "hamstring",
+          30,
+          "right"
+        ],
+        [
+          "figure",
+          45,
+          "right"
+        ],
+        [
+          "hamstring",
+          30,
+          "left"
+        ],
+        [
+          "figure",
+          45,
+          "left"
+        ],
+        [
+          "supineReach",
+          15
+        ],
+        [
+          "twist",
+          45,
+          "right"
+        ],
+        [
+          "twist",
+          45,
+          "left"
+        ],
+        [
+          "rest",
+          45
+        ]
+      ],
+      "views": "20M",
+      "rank": 4,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "sourceFirstHold": 23,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-morning10",
+      "title": "Ten-minute morning stretch",
+      "subtitle": "Mady Morrison · Ten-minute morning stretch",
+      "kind": "mady",
+      "focus": [
+        "full"
+      ],
+      "color": "clay",
+      "hero": "child",
+      "video": "ihba9Lw0tv4",
+      "sourceStart": 11,
+      "sourceEnd": 666,
+      "sequence": [
+        [
+          "child",
+          30
+        ],
+        [
+          "childTwist",
+          30,
+          "right"
+        ],
+        [
+          "childTwist",
+          30,
+          "left"
+        ],
+        [
+          "sideWave",
+          30
+        ],
+        [
+          "dog",
+          30
+        ],
+        [
+          "lungeCircle",
+          30,
+          "right"
+        ],
+        [
+          "lungeCircle",
+          30,
+          "left"
+        ],
+        [
+          "heartTwist",
+          30
+        ],
+        [
+          "fold",
+          30,
+          "right"
+        ],
+        [
+          "miniWild",
+          30,
+          "right"
+        ],
+        [
+          "fold",
+          30,
+          "left"
+        ],
+        [
+          "miniWild",
+          30,
+          "left"
+        ],
+        [
+          "butterfly",
+          30
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "right"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "left"
+        ],
+        [
+          "breathe",
+          45
+        ]
+      ],
+      "views": "19M",
+      "rank": 5,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-posture",
+      "title": "Daily posture stretch",
+      "subtitle": "Mady Morrison · Daily posture stretch",
+      "kind": "mady",
+      "focus": [
+        "shoulders"
+      ],
+      "color": "sage",
+      "hero": "shoulderCircles",
+      "video": "BPlCatqZRPI",
+      "sourceStart": 11,
+      "sourceEnd": 641,
+      "sequence": [
+        [
+          "shoulderCircles",
+          30
+        ],
+        [
+          "angel",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "thoracic",
+          30,
+          "right"
+        ],
+        [
+          "thoracic",
+          30,
+          "left"
+        ],
+        [
+          "puppy",
+          30
+        ],
+        [
+          "sphinx",
+          30
+        ],
+        [
+          "locust",
+          30
+        ],
+        [
+          "proneTwist",
+          30,
+          "right"
+        ],
+        [
+          "proneTwist",
+          30,
+          "left"
+        ],
+        [
+          "neckSequence",
+          45
+        ],
+        [
+          "heartTwist",
+          30
+        ],
+        [
+          "camelShake",
+          45
+        ],
+        [
+          "bridgeHold",
+          30
+        ],
+        [
+          "rest",
+          30
+        ]
+      ],
+      "views": "14M",
+      "rank": 6,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-hips",
+      "title": "Hips & lower-back stretch",
+      "subtitle": "Mady Morrison · Hips & lower-back stretch",
+      "kind": "mady",
+      "focus": [
+        "hips"
+      ],
+      "color": "clay",
+      "hero": "seatedCat",
+      "video": "HzXkMnvqojE",
+      "sourceStart": 11,
+      "sourceEnd": 891,
+      "sequence": [
+        [
+          "spineCircle",
+          30
+        ],
+        [
+          "sideLeg",
+          30,
+          "right"
+        ],
+        [
+          "sideLeg",
+          30,
+          "left"
+        ],
+        [
+          "hipRotation",
+          30
+        ],
+        [
+          "butterfly",
+          30
+        ],
+        [
+          "dog",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "right"
+        ],
+        [
+          "hipOpener",
+          30,
+          "right"
+        ],
+        [
+          "pigeon",
+          30,
+          "right"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "left"
+        ],
+        [
+          "downDog",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "left"
+        ],
+        [
+          "hipOpener",
+          30,
+          "left"
+        ],
+        [
+          "pigeon",
+          30,
+          "left"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "right"
+        ],
+        [
+          "straddle",
+          30
+        ],
+        [
+          "singleKnee",
+          30,
+          "right"
+        ],
+        [
+          "twist",
+          30,
+          "right"
+        ],
+        [
+          "singleKnee",
+          30,
+          "left"
+        ],
+        [
+          "twist",
+          30,
+          "left"
+        ],
+        [
+          "happyBaby",
+          30
+        ],
+        [
+          "rest",
+          30
+        ]
+      ],
+      "views": "10M",
+      "rank": 7,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-morning5",
+      "title": "Five-minute morning stretch",
+      "subtitle": "Mady Morrison · Five-minute morning stretch",
+      "kind": "mady",
+      "focus": [
+        "full"
+      ],
+      "color": "clay",
+      "hero": "seatedTwist",
+      "video": "sAf67xFS-qE",
+      "sourceStart": 10,
+      "sourceEnd": 334,
+      "sequence": [
+        [
+          "seatedTwistBoth",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "twistedLunge",
+          30,
+          "right"
+        ],
+        [
+          "twistedLunge",
+          30,
+          "left"
+        ],
+        [
+          "fold",
+          30,
+          "right"
+        ],
+        [
+          "fold",
+          30,
+          "left"
+        ],
+        [
+          "puppy",
+          30
+        ],
+        [
+          "camelKneeling",
+          30
+        ]
+      ],
+      "views": "9.1M",
+      "rank": 8,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "transitions": [
+        10,
+        10,
+        12,
+        12,
+        10,
+        10,
+        10,
+        10
+      ],
+      "sourceFirstHold": 20,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-calm",
+      "title": "Stretch & unwind",
+      "subtitle": "Mady Morrison · Stretch & unwind",
+      "kind": "mady",
+      "focus": [
+        "calm"
+      ],
+      "color": "clay",
+      "hero": "sit",
+      "video": "yqeirBfn2j4",
+      "sourceStart": 11,
+      "sourceEnd": 851,
+      "sequence": [
+        [
+          "breathe",
+          45
+        ],
+        [
+          "halfNeck",
+          30
+        ],
+        [
+          "dynamicSide",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "childRoll",
+          45
+        ],
+        [
+          "crossFold",
+          80
+        ],
+        [
+          "chestFloor",
+          30
+        ],
+        [
+          "butterfly",
+          45
+        ],
+        [
+          "seatedForward",
+          45
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "right"
+        ],
+        [
+          "seatedCrossTwist",
+          30,
+          "left"
+        ],
+        [
+          "figure",
+          45,
+          "right"
+        ],
+        [
+          "figure",
+          45,
+          "left"
+        ],
+        [
+          "twist",
+          45,
+          "right"
+        ],
+        [
+          "twist",
+          45,
+          "left"
+        ],
+        [
+          "rest",
+          60
+        ]
+      ],
+      "views": "7.6M",
+      "rank": 9,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    },
+    {
+      "id": "mady-morning15",
+      "title": "Fifteen-minute morning stretch",
+      "subtitle": "Mady Morrison · Fifteen-minute morning stretch",
+      "kind": "mady",
+      "focus": [
+        "full"
+      ],
+      "color": "clay",
+      "hero": "sit",
+      "video": "4snu7NxD4nM",
+      "sourceStart": 11,
+      "sourceEnd": 821,
+      "sequence": [
+        [
+          "breathe",
+          45
+        ],
+        [
+          "side",
+          30,
+          "right"
+        ],
+        [
+          "side",
+          30,
+          "left"
+        ],
+        [
+          "crossFoldStatic",
+          30
+        ],
+        [
+          "cat",
+          30
+        ],
+        [
+          "calfKneeling",
+          30,
+          "right"
+        ],
+        [
+          "calfKneeling",
+          30,
+          "left"
+        ],
+        [
+          "puppy",
+          30
+        ],
+        [
+          "dog",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "right"
+        ],
+        [
+          "fold",
+          30,
+          "right"
+        ],
+        [
+          "lungeQuad",
+          30,
+          "right"
+        ],
+        [
+          "dogWaves",
+          30
+        ],
+        [
+          "lunge",
+          30,
+          "left"
+        ],
+        [
+          "fold",
+          30,
+          "left"
+        ],
+        [
+          "lungeQuad",
+          30,
+          "left"
+        ],
+        [
+          "sphinx",
+          30
+        ],
+        [
+          "child",
+          30
+        ],
+        [
+          "neckSequenceLong",
+          60
+        ]
+      ],
+      "views": "6.8M",
+      "rank": 10,
+      "description": "The source exercise order, hold lengths and transition gaps, with original Still diagrams and cue sounds. Includes an opening setup countdown; video intro and outro omitted.",
+      "transitions": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        15,
+        10,
+        10
+      ],
+      "sourceFirstHold": 21,
+      "initialSetup": 10
+    }
+  ]
+}
